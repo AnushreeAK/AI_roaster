@@ -1,0 +1,3 @@
+2025-08-06 10:58:08.746303 | Roast | Input: Surprise me! | Output: You said: *Surprise me!*... and still thought you’d escape a roast? 😏
+2025-08-06 12:07:31.518713 | Roast | Input: Surprise me! | Output: You said: *Surprise me!*... and still thought you’d escape a roast? 😏
+2025-08-06 12:14:51.582954 | Compliment | Input: madiha is cute | Output: You said: *madiha is cute*... and still thought you’d escape a roast? 😏
